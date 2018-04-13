@@ -1,0 +1,1 @@
+이 페이지는 typedscript.js 의 API 문서입니다.
