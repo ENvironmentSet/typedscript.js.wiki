@@ -1,1 +1,1 @@
-이 페이지는 typedscript.js 의 API 문서입니다.
+이 페이지는 typedscript.js 의 API를 다룹니다.
